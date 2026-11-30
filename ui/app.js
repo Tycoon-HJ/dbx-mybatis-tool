@@ -1,6 +1,10 @@
 /**
- * dbx-mybatis-tool — 解析 MyBatis / MyBatis-Plus 的 DEBUG 日志，
+ * MyBatis SQL Fill — 解析 MyBatis / MyBatis-Plus 的 DEBUG 日志，
  * 把 Parameters 行中的参数回填到 Preparing SQL 的 ? 占位符，得到可直接执行的 SQL。
+ *
+ * Derived from MyBatis SQL Fill (https://github.com/sunsugary/dbx-plugin-mybatis-sql-fill,
+ * Apache-2.0); modified by Tycoon-HJ, 2026: added mapper-XML → SQL engine, custom
+ * log-format templates and UI changes; log-fill parser and styles derived from the original.
  *
  * 解析引擎为纯函数（parseLog / parseParams / fillSql 等）并 export，
  * 便于在 Node 中运行测试：node test/run.mjs

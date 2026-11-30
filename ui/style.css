@@ -1,3 +1,6 @@
+/* Derived from MyBatis SQL Fill (https://github.com/sunsugary/dbx-plugin-mybatis-sql-fill,
+   Apache-2.0); modified by Tycoon-HJ, 2026. */
+
 /* 使用 DBX 注入的主题 tokens（--color-*、--radius-*、--font-*），带 fallback 以便脱离宿主也能看 */
 * { box-sizing: border-box; }
 
@@ -33,6 +36,14 @@ body {
   opacity: 0.7;
   font-size: 12px;
 }
+
+.page-foot {
+  flex: none;
+  font-size: 12px;
+  opacity: 0.6;
+  text-align: center;
+}
+.page-foot a { color: inherit; }
 
 .pane {
   border: 1px solid color-mix(in srgb, currentColor 14%, transparent);

@@ -1,0 +1,14 @@
+dbx-mybatis-tool
+Copyright 2026 Tycoon-HJ
+
+This product is a community fork of MyBatis SQL Fill:
+    MyBatis SQL Fill
+    https://github.com/sunsugary/dbx-plugin-mybatis-sql-fill
+    Copyright sunsugary
+    Licensed under the Apache License, Version 2.0.
+
+Modified by Tycoon-HJ, 2026: added mapper-XML → SQL engine, custom log-format
+templates and UI changes; log-fill parser and styles derived from the original.
+
+The original work and this fork are both distributed under the Apache License,
+Version 2.0. See LICENSE for the full license text.

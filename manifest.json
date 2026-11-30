@@ -3,9 +3,9 @@
   "manifest_version": 1,
   "id": "dbx-mybatis-tool",
   "name": "dbx-mybatis-tool",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "tycoon",
-  "description": "Paste MyBatis DEBUG logs or mapper XML and get executable SQL.",
+  "description": "Community fork of MyBatis SQL Fill (sunsugary, Apache-2.0): paste MyBatis DEBUG logs or mapper XML and get executable SQL; adds a mapper-XML → SQL engine, custom log-format templates and UI changes.",
   "icon": "assets/plugin.svg",
   "source": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
   "homepage": "https://github.com/Tycoon-HJ/dbx-mybatis-tool",
@@ -30,7 +30,7 @@
   "localizations": {
     "zh-CN": {
       "name": "MyBatis工具箱",
-      "description": "粘贴 MyBatis 日志或 mapper XML，生成可直接执行的 SQL。",
+      "description": "基于 MyBatis SQL Fill（sunsugary，Apache-2.0）的社区分支：粘贴 MyBatis 日志或 mapper XML，生成可直接执行的 SQL；新增 mapper XML 转 SQL 引擎、可配置日志格式模板与界面调整。",
       "contributions": {
         "dbx-mybatis-tool.workbench": {
           "label": "MyBatis工具箱",

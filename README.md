@@ -1,7 +1,7 @@
 # MyBatis 工具箱（DBX 插件）
 
 > 把 MyBatis 调试日志或 mapper XML 一步转换成可直接执行的 SQL。
-> 参考（MyBatis SQL Fill插件，地址详见：https://github.com/sunsugary/dbx-plugin-mybatis-sql-fill）
+> 基于 MyBatis SQL Fill（sunsugary，Apache-2.0）衍生：https://github.com/sunsugary/dbx-plugin-mybatis-sql-fill，修改说明见 [NOTICE](NOTICE)。
 
 `dbx-mybatis-tool` 是 DBX 的纯前端插件。它不连接数据库、不依赖后端服务，所有解析和 SQL 生成都在浏览器沙箱内完成：粘贴日志或 XML，即时得到展开后的 SQL，并可一键复制到 SQL 编辑器执行。
 
@@ -347,7 +347,7 @@ XML 语句对象：
 | --- | --- |
 | `manifest_version` | `1` |
 | `id` | `dbx-mybatis-tool` |
-| `version` | `1.0.0` |
+| `version` | `1.0.1` |
 | `engines.host_api` | `1` |
 | `entrypoints.ui` | `ui` / `ui/index.html` |
 | `contributions` | `workbench`：MyBatis工具箱 |
@@ -376,6 +376,8 @@ XML 语句对象：
 ```text
 .
 ├── manifest.json                # 插件身份、入口、workbench 贡献点、中文本地化
+├── NOTICE                       # 原作署名、许可证与修改说明
+├── LICENSE                      # Apache-2.0
 ├── dbx-plugin.toml              # 打包范围：assets + ui
 ├── .dbx-store.json              # 插件仓库元数据（标签、许可证、release notes）
 ├── assets/
@@ -451,8 +453,8 @@ DBX_PLUGIN_TARGET=universal \
 产物：
 
 ```text
-dist/dbx-mybatis-tool-1.0.0-universal.dbxp
-dist/dbx-mybatis-tool-1.0.0-universal.artifact.json
+dist/dbx-mybatis-tool-1.0.1-universal.dbxp
+dist/dbx-mybatis-tool-1.0.1-universal.artifact.json
 ```
 
 `.dbxp` 是 zip 格式，包含 `manifest.json`、`assets/`、`ui/` 和 `checksums.json`。本地产物为未签名候选包，仅用于自测/评审。
